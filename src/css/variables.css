@@ -1,11 +1,11 @@
 :root {
   /* Common variables */
-  --font-arabic: 'Tajawal', sans-serif;
+  --font-arabic: 'Cairo', 'Tajawal', sans-serif;
   --font-english: 'Inter', sans-serif;
   
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
   --radius-full: 9999px;
   
   --spacing-1: 4px;
@@ -31,38 +31,50 @@
 }
 
 body.theme-light {
-  --bg-color: #f0f0f0;
-  --surface-color: #ffffff;
-  --surface-hover: #e5e5e5;
-  --border-color: rgba(0,0,0,0.1);
-  
-  --text-primary: #050505;
-  --text-secondary: rgba(0,0,0,0.6);
-  --text-muted: rgba(0,0,0,0.4);
-  
-  --accent-color: #a8e600;
-  --accent-hover: #BFFF00;
-  --accent-light: rgba(191, 255, 0, 0.2);
-  
-  --success-color: #BFFF00;
-  --warning-color: #f59e0b;
-  --danger-color: #ef4444;
+  --bg-color: #FAF7F0;
+  --surface-color: #FFFFFF;
+  --surface-hover: #F1ECE2;
+  --border-color: rgba(189, 140, 45, 0.26);
 
-  --shadow-sm: none;
-  --shadow-md: none;
-  --shadow-lg: none;
+  --text-primary: #1A1712;
+  --text-secondary: #4A453D;
+  --text-muted: #7A7364;
+
+  --accent-color: #BD8C2D;
+  --accent-hover: #A67C24;
+  --accent-light: rgba(218, 165, 32, 0.14);
+
+  --success-color: #2f9e5f;
+  --warning-color: #b7791f;
+  --danger-color: #c0392b;
+
+  --shadow-sm: 0 1px 2px rgba(26, 23, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 23, 18, 0.08);
+  --shadow-lg: 0 18px 48px rgba(26, 23, 18, 0.12);
 }
 
 body.theme-dark {
-  --bg-color: #050505;
-  --surface-color: #121212;
-  --surface-hover: #1a1a1a;
-  --border-color: rgba(255, 255, 255, 0.15);
-  
-  --text-primary: #f0f0f0;
-  --text-secondary: rgba(255, 255, 255, 0.6);
-  --text-muted: rgba(255, 255, 255, 0.4);
-  
+  --bg-color: #101014;
+  --surface-color: #16161c;
+  --surface-hover: #1e1e26;
+  --border-color: rgba(218, 165, 32, 0.24);
+
+  --text-primary: #FAF7F0;
+  --text-secondary: #D1CBC0;
+  --text-muted: #9c968b;
+
+  --accent-color: #DAA520;
+  --accent-hover: #F7D060;
+  --accent-light: rgba(218, 165, 32, 0.14);
+
+  --success-color: #4ade80;
+  --warning-color: #f0b429;
+  --danger-color: #ef4444;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 22px 60px rgba(0, 0, 0, 0.55);
+}
   --accent-color: #BFFF00;
   --accent-hover: #a8e600;
   --accent-light: rgba(191, 255, 0, 0.1);
