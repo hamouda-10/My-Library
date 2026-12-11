@@ -25,6 +25,20 @@ export class BookManager {
         return newBook;
     }
     
+    static clearAll() {
+        const books = getBooks();
+        let deleted = [];
+        try { deleted = JSON.parse(localStorage.getItem('library_deleted') || '[]'); } catch { deleted = []; }
+        const keys = new Set(deleted.map(x => String(x).trim().toLowerCase()));
+        books.forEach(b => {
+            const key = String(b.title || '').trim().toLowerCase();
+            if (key && !keys.has(key)) { deleted.push(b.title); keys.add(key); }
+        });
+        localStorage.setItem('library_deleted', JSON.stringify(deleted));
+        localStorage.setItem('library_cleared', '1');
+        saveBooks([]);
+    }
+
     static update(id, updates) {
         const books = getBooks();
         const index = books.findIndex(b => b.id === id);
